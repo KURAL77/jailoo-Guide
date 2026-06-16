@@ -1,0 +1,6 @@
+{
+  "name": "Jailoo Guide",
+  "description": "Гид по жайлоо туризму Кыргызстана, проживание в юртах, офлайн-карты и ИИ чат-бот для бронирования и рекомендаций по экипировке.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

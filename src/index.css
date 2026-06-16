@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Forum&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;650;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-nomad: "Philosopher", "Forum", serif;
+  --font-royal: "Forum", "Philosopher", serif;
+}
+
+/* Beautiful custom ornaments / pattern styling for nomadic eastern theme */
+.pattern-bg {
+  background-color: #064e3b; /* bg-emerald-950 */
+  background-image: radial-gradient(rgba(245, 158, 11, 0.15) 1px, transparent 0),
+                    radial-gradient(rgba(245, 158, 11, 0.15) 1px, transparent 0);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+.nomad-border {
+  border-image: linear-gradient(to right, #f59e0b, #10b981, #f59e0b) 1;
+}
+
+.nomad-gradient-text {
+  background: linear-gradient(135deg, #fbbf24 10%, #f59e0b 50%, #d97706 90%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
